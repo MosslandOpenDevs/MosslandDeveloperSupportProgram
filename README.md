@@ -84,7 +84,7 @@ Mossland's frontier direction: reality generates the agenda, AI agents reason ov
 
 - **[BRIDGE 2026](https://github.com/MosslandOpenDevs/bridge-2026)** — A **Physical AI governance OS** where reality signals become proposals, agents reach consensus, humans decide, execution happens atomically, and outcomes are proven on-chain (Reality Oracle → Inference Mining → Agentic Consensus → Human Governance → Atomic Actuation → Proof of Outcome).
   - → *Status:* Design & Spec
-- **[Agentic Orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator)** — An autonomous multi-agent engine where dozens of AI agents debate across three phases (Divergence → Convergence → Planning) to discover, plan, and help build micro Web3 services, with hybrid local/cloud LLM routing and human-in-the-loop promotion.
+- **[Agentic Orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator)** — An autonomous multi-agent engine where dozens of AI agents debate across three phases (Divergence → Convergence → Planning) to discover, plan, and help build micro Web3 services. Plans above an auto-approval score are approved automatically; the rest stay as drafts until a person approves them. Paid-model generation was stopped on 2026-12-06: debates now run on a local model only and no new plans are promoted.
   - → *Live dashboard:* **[ao.moss.land](https://ao.moss.land)** · *Status:* Active
 
 ### 📡 AI Intelligence & Media
@@ -198,7 +198,7 @@ Mossland's frontier direction: reality generates the agenda, AI agents reason ov
 
 - **[BRIDGE 2026](https://github.com/MosslandOpenDevs/bridge-2026)** — 현실 신호가 제안이 되고, 에이전트가 합의에 이르고, 사람이 결정하며, 실행이 원자적으로 일어나고, 결과가 온체인으로 증명되는 **피지컬 AI 거버넌스 OS**입니다 (Reality Oracle → Inference Mining → Agentic Consensus → Human Governance → Atomic Actuation → Proof of Outcome).
   - → *상태:* 설계 & 명세
-- **[Agentic Orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator)** — 다수의 AI 에이전트가 3단계(발산 → 수렴 → 계획)에 걸쳐 토론하며 마이크로 Web3 서비스를 발굴·기획·구현까지 지원하는 자율 멀티 에이전트 엔진입니다. 로컬/클라우드 LLM 하이브리드 라우팅과 사람 개입(human-in-the-loop) 승격을 지원합니다.
+- **[Agentic Orchestrator](https://github.com/MosslandOpenDevs/agentic-orchestrator)** — 다수의 AI 에이전트가 3단계(발산 → 수렴 → 계획)에 걸쳐 토론하며 마이크로 Web3 서비스를 발굴·기획·구현까지 지원하는 자율 멀티 에이전트 엔진입니다. 자동 승인 점수를 넘은 계획은 자동으로 승인되고, 나머지는 사람이 승인할 때까지 초안으로 남습니다. 2026-12-06에 유료 모델 생성을 중지했습니다. 지금은 로컬 모델로만 토론하며 새 계획은 승격되지 않습니다.
   - → *대시보드:* **[ao.moss.land](https://ao.moss.land)** · *상태:* 활성
 ### 📡 AI 인텔리전스 & 미디어
 - **[Alpha](https://github.com/MosslandOpenDevs/alpha)** — 한국 크립토 × AI 버티컬 미디어 플랫폼입니다. AI가 합성한 데일리 브리프, RAG 기반 Q&A, 성과 기록이 공개된 AI 페르소나, 그리고 Claude·Cursor·Cline·Continue·Zed용 **12개 도구 MCP 서버**([alpha-mcp](https://github.com/MosslandOpenDevs/alpha-mcp))를 제공합니다.
